@@ -9,7 +9,7 @@
 
 ## Science and Technology
 * [Science Adventures](./science_adventures/ScienceAdventures.md)
-* Programming Projects
+* [Programming Projects](./ProgrammingProjects.md)
 * [Ed Tech Software Guides ](./software_guides/guides.md)
 * [Directory of STEM Careers in Kentucky](./stem_careers/directory.pdf)
 * Technology Zines
